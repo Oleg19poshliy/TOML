@@ -275,5 +275,5 @@ def main():
         sys.exit(1)
 
 
-if __name__ == "__main_":
+if __name__ == "__main__":
     main()
